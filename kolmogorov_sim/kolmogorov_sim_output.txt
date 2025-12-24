@@ -1,0 +1,17 @@
+Kolmogorov Complexity Simulation Results
+======================================
+
+1. Sequence entropy & compression sizes:
+        Sequence  Gzip_Size  LZMA_Size
+0  Seq0_original        377        464
+1   Seq0_mutated        373        464
+2  Seq1_original        370        460
+3   Seq1_mutated        370        460
+4  Seq2_original        375        464
+5   Seq2_mutated        373        468
+6  Seq3_original        371        460
+7   Seq3_mutated        374        464
+8  Seq4_original        383        476
+9   Seq4_mutated        381        464
+
+2. Normalized Compression Distance (NCD) between sequences:

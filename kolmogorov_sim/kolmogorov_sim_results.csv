@@ -1,0 +1,11 @@
+Sequence,Gzip_Size,LZMA_Size
+Seq0_original,375,468
+Seq0_mutated,371,464
+Seq1_original,374,460
+Seq1_mutated,368,460
+Seq2_original,372,464
+Seq2_mutated,373,460
+Seq3_original,371,456
+Seq3_mutated,373,460
+Seq4_original,371,460
+Seq4_mutated,371,460
